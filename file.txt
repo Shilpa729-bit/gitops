@@ -1,0 +1,4 @@
+Giving you all few tasks to complete before next session .... 
+1. Create RG1 in CI region and VM01 , RG2 . Goto VM01 and click on ... Which shows move option with 3 conditions then choose move resources to different RG , then move to WE .
+2. Create another subscription and move the same resource to another subscription
+
